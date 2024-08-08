@@ -1,2 +1,2 @@
-# SC-GCN
-SC-GCN: Identifying Phenotype-Associated Subpopulations Using Graph Convolutional Networks in Clinical Survival Analysis
+# SCBT-GDL
+SCBT-GDL: Graph Deep Learning for Integrating Single-Cell and Bulk Transcriptomics to Identify Clinical Cancer Subtypes
