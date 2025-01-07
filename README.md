@@ -6,9 +6,8 @@ scBGDL integrates single-cell and bulk transcriptomic data to construct sample-s
 <HR>
 
 ### datasets
-+ clinical_data: Clinical information of each cohort, stored in csv format. At least three columns, id, event time and event state are required for training or obtaining evaluation results.
-+ WSIs: Store whole slide images of each cohort.
-+ patches: Store patches extracted from WSIs.
-+ graphs: Store graph representation of WSIs.
-+ gradients: Store gradients of patches in TCGA discovery cohort.
-
++ Survival_data: Survival information of each cohort, stored in csv format. At least three columns, id, survival time and survival state are required.
++ RNAseq expression: Store RNAseq expression of each cohort.
++ Single cell expression: Store Single cell expression.
++ Key genes: Store key genes for clinical sample.
++ graphs: Store graph representation of  clinical samples in each cohort.
