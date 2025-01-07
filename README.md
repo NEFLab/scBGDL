@@ -28,5 +28,5 @@ Follow the steps below to utilize scBGDL effectively:
 + Train the Predictive Model  
    Execute `train_predictive_model.py` to train the graph-based deep learning (GDL) model.  
 + Calculate Risk Scores  
-   Once the model training is complete, use `get_risk_score.py` to calculate the risk score for each clinical sample based on the trained GDL model.  
+   Once the model training is complete, use `model_evaluation.py` to calculate the risk score for each clinical sample based on the trained GDL model.  
 
