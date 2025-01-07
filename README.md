@@ -5,24 +5,6 @@ scBGDL integrates single-cell and bulk transcriptomic data to construct sample-s
 </div>
 <HR>
 
-### datasets
-+ Survival_data: Survival information of each cohort, stored in csv format. At least three columns, id, survival time and survival state are required.
-+ RNAseq expression: Store RNAseq expression of each cohort.
-+ Single cell expression: Store Single cell expression.
-+ Key genes: Store key genes for clinical sample.
-+ graphs: Store graph representation of  clinical samples in each cohort.
-<HR>
-
-### Usage
-Please adhere to the following workflow for using scBGDL:
-
-+ Configuration Environment.
-+ Create a folder for your data in datasets and download datasets.
-+ Use get_Sample-Specific_KeyGenes.py to identify the key genes for each clinical sample.
-+ Use conceptualize_Sample-Specific_graph.py to obtain graph representation for each clinical sample.
-+ Run train_predictive_model.py to train the GDL model.
-+ Using get_risk_score.py When training is complete you can use this GDL model to calculate risk socre from each clinical sample.
-
 ### Datasets  
 + Survival_data: Contains survival information for each cohort, stored in CSV format. The file must include at least three columns: `id`, `survival_time`, and `survival_state`.  
 + RNA-seq Expression: Contains RNA-seq expression data for each cohort.  
