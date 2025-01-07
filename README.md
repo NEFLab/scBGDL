@@ -11,3 +11,15 @@ scBGDL integrates single-cell and bulk transcriptomic data to construct sample-s
 + Single cell expression: Store Single cell expression.
 + Key genes: Store key genes for clinical sample.
 + graphs: Store graph representation of  clinical samples in each cohort.
+<HR>
+
+### Usage
+Please adhere to the following workflow for using scBGDL:
+
++ Configuration Environment.
++ Create a folder for your data in datasets and download or move the WSIs there.
++ Use data_preprocessing/multi_thread_WSI_segmentation.py to segment WSIs into patches.
++ Use get_patches_feature/conceptualize_WSI_to_graph.py to obtain representation vector of patches.
++ Use construct_OCDPI/utils/conceptualize_WSI_to_graph.py to obtain graph representation for WSIs.
++ Run construct_OCDPI/train.py to train the GDL model. When training is complete you can use this GDL model to calculate OCDPI (Ovarian Cancer Digital Pathology Index) from each WSI.
++ Using construct_OCDPI/evaluation.py you can obtain the evaluation results of the survival prediction performance of the GDL model.
