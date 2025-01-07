@@ -9,7 +9,7 @@ from sklearn.preprocessing import QuantileTransformer
 # Parse arguments for standardized file paths and parameters
 def get_args(cohort):
     parser = argparse.ArgumentParser(description='Graph-based deep learning')
-    parser.add_argument('--workspace', default=f'../Datasets/clinical_data/{cohort}_cohort.csv')
+    parser.add_argument('--workspace', default=f'../Datasets/Survival_data/{cohort}_cohort.csv')
     parser.add_argument('--RNAseqMatrix', default=f'../Datasets/RNA-seq Expression/{cohort}_cohort.csv')
     parser.add_argument('--ScMatrix', default=f'../Datasets/Single-Cell Expression/{cohort}_matrix.csv')
     parser.add_argument('--TopGene', default=f'../Datasets/KeyGenes/{cohort}_KeyGene.npy')
