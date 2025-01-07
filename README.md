@@ -1,2 +1,3 @@
-# SCBT-GDL
-SCBT-GDL: Graph Deep Learning for Integrating Single-Cell and Bulk Transcriptomics to Identify Clinical Cancer Subtypes
+# Graph-based Deep Learning for Integrating Single-Cell and Bulk Transcriptomic Data to Identify Clinical Cancer Subtypes
+scBGDL integrates single-cell and bulk transcriptomic data to construct sample-specific gene graphs and utilizes graph-based deep learning with self-attention mechanisms to enhance survival prediction and cancer subtype classification, thereby improving the precision of cancer subtype evaluation.
+
