@@ -5,14 +5,14 @@ from statsmodels.stats.multitest import multipletests
 
 def get_key_genes(cohort=''):
     # Load bulk RNA-seq expression data
-    expression_rnaseq = pd.read_csv(f'../Datasets/RNAseq_expression/{cohort}_cohort.csv')
+    expression_rnaseq = pd.read_csv(f'../Datasets/RNA-seq Expression/{cohort}_cohort.csv')
     sample_ids = expression_rnaseq.iloc[:, 0]
     expression_rnaseq = expression_rnaseq.iloc[:, 1:]
     expression_rnaseq.index = sample_ids
     expression_rnaseq = pd.DataFrame(expression_rnaseq, index=sample_ids, columns=expression_rnaseq.columns)
 
     # Load single-cell RNA expression data
-    expression_cell = pd.read_csv("../Datasets/SC_expression/{cohort}_matrix.csv")
+    expression_cell = pd.read_csv("../Datasets/Single-Cell Expression/{cohort}_matrix.csv")
     gene_ids = expression_cell.iloc[:, 0]
     expression_cell = expression_cell.iloc[:, 1:]
     expression_cell.index = gene_ids
@@ -83,6 +83,3 @@ def get_key_genes(cohort=''):
 
     # Save key genes as a numpy file
     np.save(f'../Datasets/KeyGenes/{cohort}_keyGene.npy', np.array(key_genes_dict, dtype=object))
-
-
-
