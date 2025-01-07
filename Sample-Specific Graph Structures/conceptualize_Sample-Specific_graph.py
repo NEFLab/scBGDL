@@ -10,8 +10,8 @@ from sklearn.preprocessing import QuantileTransformer
 def get_args(cohort):
     parser = argparse.ArgumentParser(description='Graph-based deep learning')
     parser.add_argument('--workspace', default=f'../Datasets/clinical_data/{cohort}_cohort.csv')
-    parser.add_argument('--RNAseqMatrix', default=f'../Datasets/RNAseq_expression/{cohort}_cohort.csv')
-    parser.add_argument('--ScMatrix', default=f'../Datasets/SC_expression/{cohort}_matrix.csv')
+    parser.add_argument('--RNAseqMatrix', default=f'../Datasets/RNA-seq Expression/{cohort}_cohort.csv')
+    parser.add_argument('--ScMatrix', default=f'../Datasets/Single-Cell Expression/{cohort}_matrix.csv')
     parser.add_argument('--TopGene', default=f'../Datasets/KeyGenes/{cohort}_KeyGene.npy')
     return parser.parse_args()
 
@@ -74,5 +74,3 @@ def compute_adjacency_matrix(features, patches):
     adjacency_matrix = adata.obsp['distances'].toarray()
     adjacency_matrix[adjacency_matrix != 0] = 1
     return adjacency_matrix
-
-
